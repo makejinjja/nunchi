@@ -1,0 +1,5 @@
+# 실제 배포 도메인으로 교체 후 사이트 루트(/robots.txt)에 올리세요
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
