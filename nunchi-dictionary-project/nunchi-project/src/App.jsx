@@ -39,7 +39,7 @@ function setCanonical(path) {
     document.head.appendChild(link);
   }
   // 실제 배포 시 아래 origin을 실제 도메인으로 교체하세요
-  link.setAttribute("href", `https://YOUR-DOMAIN.com${path}`);
+  link.setAttribute("href", `https://nunchi-project-six.vercel.app${path}`);
 }
 
 function useSeo({ title, description, path }) {
